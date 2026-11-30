@@ -37,7 +37,7 @@ On my own I ship open-source projects with automated tests, CI and design docs. 
 
 | Project | What it is |
 | :-- | :-- |
-| **AbyssInject** *(private)* | Offline SQL injection analysis: tree-sitter parsing, control-flow and call graphs, interprocedural taint analysis. Never touches a live target; hash-chained audit log; human review required for every finding. |
+| [**AbyssInject**](https://github.com/sabhckr/abyssinject) | Offline SQL injection analysis: tree-sitter parsing, control-flow and call graphs, interprocedural taint analysis. Never touches a live target; hash-chained audit log; human review required for every finding. |
 | [**AutoXSS**](https://github.com/sabhckr/autoxss) · [**BrokenXSS**](https://github.com/sabhckr/brokenxss) | XSS scanners I built for my bug bounty work. |
 
 ---

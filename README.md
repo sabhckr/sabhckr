@@ -18,7 +18,20 @@
 
 I started in security: bug bounty on HackerOne and part-time penetration testing of web and SaaS products. Now I work remotely for **Privacy Management Group** (Cyprus) as an AI-assisted developer, where I redesigned the client portal (96 screens in three languages), audited the live portal (79 accessibility, privacy, security and performance findings, each with a fix) and redesigned the website and Flutter mobile app.
 
-On my own I ship open-source projects with automated tests, CI and design docs. I use AI tools every day to move faster, and I review every change myself before it ships.
+On my own I ship open-source projects with automated tests, CI and design docs; AbyssInject alone has 1,000+ tests running on every push. I use AI tools every day to move faster, and I review every change myself before it ships.
+
+---
+
+## Security reviews
+
+I review my own apps the way I'd test a client's: every finding is reproduced first, fixed with a regression test that fails without the fix, and written up. December 2026: **13 confirmed issues across four projects, all fixed.** Reviews were done with AI assistance; each result is backed by a test.
+
+| Project | Confirmed | Highlights | Write-up |
+| :-- | :-: | :-- | :-- |
+| **Help Lagbe?** | 7 | **High:** a password-only session could replace a staff member's authenticator and bypass MFA. Also: open redirect via a scheme-only `next` value, a broken two-person publishing rule, and a missing per-role scope on request details. | [Report](https://github.com/sabhckr/help-lagbe/blob/main/docs/security/2026-12-audit.md) |
+| **Stranger** | 3 | A client-supplied `X-Forwarded-For` defeated the per-IP cap, IP bans and rate limits. One person could trigger the auto-ban with self-minted identities. | [Report](https://github.com/sabhckr/stranger/blob/security-audit/docs/security/2026-12-audit.md) · [PR](https://github.com/sabhckr/stranger/pull/1) |
+| **Blood Donation** | 2 | Open redirect via control characters (`/%09/evil.example`) after a real sign-in. Password re-checks had no attempt limit, which bypassed the sign-in lockout. | [Report](https://github.com/sabhckr/blood-donation/blob/main/docs/security/2026-12-audit.md) |
+| **AbyssInject** | 1 | Archive safety checks passed on macOS only because APFS refused the files. Linux CI exposed Unicode look-alike duplicates and unbounded path depth. | [Note](https://github.com/sabhckr/abyssinject/blob/main/docs/security/2026-12-archive-extraction.md) |
 
 ---
 

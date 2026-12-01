@@ -38,7 +38,8 @@ On my own I ship open-source projects with automated tests, CI and design docs. 
 | Project | What it is |
 | :-- | :-- |
 | [**AbyssInject**](https://github.com/sabhckr/abyssinject) | Offline SQL injection analysis: tree-sitter parsing, control-flow and call graphs, interprocedural taint analysis. Never touches a live target; hash-chained audit log; human review required for every finding. |
-| [**AutoXSS**](https://github.com/sabhckr/autoxss) · [**BrokenXSS**](https://github.com/sabhckr/brokenxss) | XSS scanners I built for my bug bounty work. |
+| [**Stranger Inspector X**](https://github.com/sabhckr/stranger-inspector-x) | Black-box security, privacy and WebRTC assessment: HTTP surface checks (headers, CSP, cookies, TLS), a CORS probe, WebRTC candidate analysis and scope-limited packet capture. Scope enforced on every request; encrypted evidence; hash-chained audit log. |
+| [**AutoXSS**](https://github.com/sabhckr/autoxss) | The XSS scanner I wrote for my bug bounty work. |
 
 ---
 

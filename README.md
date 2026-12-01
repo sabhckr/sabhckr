@@ -31,7 +31,7 @@ On my own I ship open-source projects with automated tests, CI and design docs. 
 | [**CLIPFORGE**](https://github.com/sabhckr/clipforge) | Turns long videos into vertical clips by snapping cuts to scene changes. SHA-256 hashes and an Ed25519-signed provenance manifest per project. Desktop + Android, v1.0 with CI. | Python, FFmpeg, Node.js, Kotlin |
 | [**DHAKA: AFTER DARK**](https://github.com/sabhckr/dhaka-after-dark-unity) | Solo-built open-world Dhaka from OpenStreetMap data, with traffic, police, jobs and saves. Automated play-through tests. | Unity 6, C# |
 | [**Help Lagbe?**](https://github.com/sabhckr/help-lagbe) | Confidential support and wrongdoing reporting with TOTP MFA, an encrypted identity store and role-based staff access. | Python, Flask |
-| [**Blood Donation**](https://github.com/sabhckr/holy-mission-blood-donation) | Bangla-first community donor network with a server-enforced service area and privacy-safe donor profiles. | TypeScript |
+| [**Blood Donation**](https://github.com/sabhckr/blood-donation) | Bangla-first community donor network with a server-enforced service area and privacy-safe donor profiles. | TypeScript |
 
 ### Security tooling
 

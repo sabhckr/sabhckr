@@ -16,15 +16,15 @@
 
 ## About
 
-I started in security: bug bounty on HackerOne and part-time penetration testing of web and SaaS products. Now I work remotely for **Privacy Management Group** (Cyprus) as an AI-assisted developer, where I redesigned the client portal (96 screens in three languages), audited the live portal (79 accessibility, privacy, security and performance findings, each with a fix) and redesigned the website and Flutter mobile app.
+I started in security: bug bounty on HackerOne and part-time penetration testing of web and SaaS products. Now I work remotely for **Privacy Management Group** (Cyprus), where I redesigned the client portal (96 screens in three languages), audited the live portal (79 accessibility, privacy, security and performance findings, each with a fix) and redesigned the website and Flutter mobile app.
 
-On my own I ship open-source projects with automated tests, CI and design docs; AbyssInject alone has 1,000+ tests running on every push. I use AI tools every day to move faster, and I review every change myself before it ships.
+On my own I ship open-source projects with automated tests, CI and design docs; AbyssInject alone has 1,000+ tests running on every push.
 
 ---
 
 ## Security reviews
 
-I review my own apps the way I'd test a client's: every finding is reproduced first, fixed with a regression test that fails without the fix, and written up. December 2026: **13 confirmed issues across four projects, all fixed.** Reviews were done with AI assistance; each result is backed by a test.
+I review my own apps the way I'd test a client's: every finding is reproduced first, fixed with a regression test that fails without the fix, and written up. December 2026: **13 confirmed issues across four projects, all fixed.** Each result is backed by a test.
 
 | Project | Confirmed | Highlights | Write-up |
 | :-- | :-: | :-- | :-- |
@@ -39,6 +39,7 @@ I review my own apps the way I'd test a client's: every finding is reproduced fi
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
+| **Candor** · [demo video](https://www.linkedin.com/feed/update/urn:li:activity:7533892079391768577/) | Interview integrity for remote hiring: on-device face, gaze and audio measurement shown to the interviewer as evidence, never as a verdict. One monitoring agreement, encrypted recordings, audited replay. In development (private repo). | FastAPI, Next.js, WebRTC, MediaPipe, PostgreSQL |
 | [**STRANGER**](https://github.com/sabhckr/stranger) | Anonymous text and WebRTC video chat with interest matching and built-in moderation. Stores no chat content. Unit, integration and two-browser Playwright tests. | React 19, Fastify 5, WebSocket, WebRTC, Redis, PostgreSQL |
 | [**NEWSWIRE**](https://github.com/sabhckr/newswire) | Self-hosted newsroom platform: watches feeds, matches stories with transparent scoring, clusters duplicates, publishes to WordPress or signed webhooks. Bangla-aware. | FastAPI, Next.js, PostgreSQL |
 | [**CLIPFORGE**](https://github.com/sabhckr/clipforge) | Turns long videos into vertical clips by snapping cuts to scene changes. SHA-256 hashes and an Ed25519-signed provenance manifest per project. Desktop + Android, v1.0 with CI. | Python, FFmpeg, Node.js, Kotlin |
